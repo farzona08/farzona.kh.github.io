@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+# Generates a simple "sad" face JPEG named sad.jpg in the current directory.
+from PIL import Image, ImageDraw
+
+W = 400
+img = Image.new("RGB", (W, W), (255, 255, 255))
+draw = ImageDraw.Draw(img)
+
+# Face
+cx, cy, r = W // 2, W // 2, 160
+draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(255, 221, 77), outline=(0, 0, 0))
+
+# Eyes
+eye_r = 18
+draw.ellipse((cx - 70 - eye_r, cy - 40 - eye_r, cx - 70 + eye_r, cy - 40 + eye_r), fill=(0, 0, 0))
+draw.ellipse((cx + 70 - eye_r, cy - 40 - eye_r, cx + 70 + eye_r, cy - 40 + eye_r), fill=(0, 0, 0))
+
+# Sad mouth (frown)
+mouth_bb = (cx - 90, cy - 20, cx + 90, cy + 110)
+draw.arc(mouth_bb, start=200, end=340, fill=(0, 0, 0), width=10)
+
+img.save("sad.jpg", quality=95)
+print("Created sad.jpg")

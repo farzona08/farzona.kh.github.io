@@ -1,0 +1,49 @@
+body {
+    background-color: #fafafa;
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+h2 {
+    color: #34495e;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+img {
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.day {
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.hard {
+    background-color: #ffe6e6; /* yumshoq qizil → qiyin kunlar */
+}
+
+.medium {
+    background-color: #fff8e6; /* yumshoq sariq → o‘rta kunlar */
+}
+
+.easy {
+    background-color: #e6ffe6; /* yumshoq yashil → oson / day off */
+}
